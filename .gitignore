@@ -1,0 +1,40 @@
+# Configuration files with sensitive data
+config/database.php
+
+# IDE and editor files
+.vscode/
+.idea/
+*.code-workspace
+.vs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Log files
+*.log
+error_log
+debug.log
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Dependencies (if using Composer)
+vendor/
+composer.lock
+
+# User uploads
+uploads/*
+!uploads/.gitkeep
+
+# Session files
+sessions/*
+!sessions/.gitkeep
